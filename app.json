@@ -1,24 +1,37 @@
 {
   "expo": {
-    "name": "CMSMobile",
+    "name": "KonnectMobile",
     "slug": "CMSMobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/apple-touch-icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.varatechnology.konnectmobile"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#1e40af",
+        "foregroundImage": "./assets/apple-touch-icon.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.varatechnology.konnectmobile"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-font",
+      "expo-sharing",
+      "./withCleartextTraffic"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8c06e524-3a07-4acf-b6ef-970cfcb305a8"
+      }
     }
   }
 }
